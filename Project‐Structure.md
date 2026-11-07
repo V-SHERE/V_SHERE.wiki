@@ -1,19 +1,30 @@
-# 📖 User Guide: How It Works
+# 📂 Project Structure
 
-##  Port Configuration
-V-Shere uses **separate ports** for different platforms to avoid conflicts:
-- **Android receiver**: Port `4040`
-- **Windows receiver**: Port `4041`
+This document outlines the directory layout and source file organization of the **V-Shere** codebase. The project follows standard Flutter clean architecture practices, separating UI screens from core networking and data services.
 
-##  Receiving Files
-1. **Start Receiver**: Open the app and tap "Receive Files".
-2. **Choose Save Folder** (Windows/iOS only): Tap "Choose Save Folder" to select custom location.
-3. **Get IP & Port**: Your device's local IP and port will be displayed.
-4. **Share Info**: Give the IP and port to the sending device.
-5. **Wait for Files**: Files sent to this IP:Port will be automatically saved.
+---
 
-##  Sending Files
-1. **Choose a Receiver**: Select a discovered device, or enter its IP address manually.
-2. **Select Files**: Tap "Choose Files" to select one or multiple files.
-3. **Send**: Tap "Send Now" to transfer all files.
-4. **Monitor Progress**: Watch real-time status updates for each file.
+## 🌳 Directory Layout
+
+```text
+v_shere/
+│
+├── lib/                      # Main source code directory
+│   ├── screens/              # User interface screens and views
+│   │   ├── home_screen.dart   # Dashboard navigation and status overview
+│   │   ├── receive_screen.dart# Receiver state management and storage settings
+│   │   └── send_screen.dart   # File picker, peer discovery UI, and batch transfer logic
+│   │
+│   ├── services/             # Core business logic and hardware integration
+│   │   └── transfer_service.dart # Local HTTP server, UDP discovery sockets, and client streams
+│   │
+│   └── main.dart             # Application entry point, system UI styling, and Material 3 theme
+│
+├── android/                  # Android-specific configuration and build files
+├── ios/                      # iOS-specific configuration and build files
+├── windows/                  # Windows desktop integration files
+├── macos/                    # macOS desktop integration files
+├── linux/                    # Linux desktop integration files
+├── test/                     # Automated unit and widget tests
+├── pubspec.yaml              # Package dependencies and asset configuration
+└── README.md                 # Project README and quick documentation
