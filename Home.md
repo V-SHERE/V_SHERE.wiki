@@ -1,4 +1,4 @@
-# 🌟 V-Shere Project Home
+#  V-Shere Project Home
 
 Welcome to the official Wiki of **V-Shere** — a fast, secure, and cross-platform local peer-to-peer (P2P) file-sharing application built with **Flutter**. 
 
@@ -6,7 +6,7 @@ V-Shere enables users to seamlessly transfer photos, videos, applications, and d
 
 ---
 
-## 📌 Quick Navigation
+##  Quick Navigation
 
 * **[Architecture and Networking](Architecture-and-Networking)**: Deep dive into the core networking logic, UDP discovery broadcasting, and lightweight HTTP server handling.
 * **[Getting Started](Getting-Started)**: Step-by-step guide on how to clone, configure, and run the project locally for development.
@@ -14,7 +14,7 @@ V-Shere enables users to seamlessly transfer photos, videos, applications, and d
 
 ---
 
-## 🚀 Key Features & Capabilities
+##  Key Features & Capabilities
 
 * **Zero Internet Required**: Operates entirely over local network infrastructure (`dart:io` sockets and HTTP streams).
 * **Automatic Peer Discovery**: Instantly detects nearby devices using UDP broadcasting beacons (`discoveryPort: 4042`) combined with active concurrent HTTP subnet scanning.
