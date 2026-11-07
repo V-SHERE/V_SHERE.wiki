@@ -2,10 +2,7 @@
 
 ##  Supported Platforms
 - **Android** (✅ Fully Supported)
-- **iOS / iPhone** (✅ Fully Supported)
 - **Windows** (✅ Fully Supported)
-- **macOS & Linux** (⏳ Coming soon)
-
 ##  Key Features
 - **Multiple File Selection**: Select and send multiple files at once.
 - **Direct Wi-Fi Transfer**: Transfer files directly over local network.
